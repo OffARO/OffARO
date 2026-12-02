@@ -1,0 +1,1129 @@
+{
+  "version": 2,
+  "name": "OffARO World (offline vector map)",
+  "description": "The whole world to zoom 7, and the countries of Europe and the states of the USA to zoom 13, cut from the Protomaps basemap (OpenStreetMap, build 20261201). Each piece can be downloaded for use without a connection.",
+  "author": "LB5ZH-4",
+  "created": "2026-12-02T10:14:38.000Z",
+  "updated": "2026-12-02T10:14:38.000Z",
+  "tileSources": [
+    {
+      "id": "offaro-world",
+      "name": "OffARO World",
+      "url": "pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/world.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/AL.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/AT.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/BY.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/BE.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/BA.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/BG.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/HR.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/CY.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/CZ.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/DK.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/EE.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/FO.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/FI.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/FR.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/DE.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/GR.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/HU.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/IS.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/IE.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/IT.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/XK.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/LV.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/LT.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/LU.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/MT.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/MD.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/ME.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/NL.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/MK.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/NO.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/PL.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/PT.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/RO.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/RS.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/SK.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/SI.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/ES.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/SE.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/CH.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/UA.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/GB.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-AL.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-AK.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-AZ.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-AR.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-CA.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-CO.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-CT.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-DE.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-FL.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-GA.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-HI.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-ID.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-IL.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-IN.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-IA.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-KS.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-KY.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-LA.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-ME.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-MD.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-MA.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-MI.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-MN.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-MS.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-MO.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-MT.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-NE.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-NV.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-NH.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-NJ.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-NM.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-NY.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-NC.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-ND.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-OH.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-OK.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-OR.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-PA.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-RI.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-SC.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-SD.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-TN.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-TX.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-UT.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-VT.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-VA.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-WA.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-WV.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-WI.pmtiles|pmtiles://https://github.com/OffARO/world-vector-map/releases/download/world-2026-12/US-WY.pmtiles",
+      "attribution": "© OpenStreetMap contributors (ODbL), Protomaps",
+      "maxZoom": 19,
+      "minZoom": 0,
+      "type": "custom",
+      "enabled": true,
+      "isOverlay": false,
+      "serviceType": "vector",
+      "archiveParts": [
+        {
+          "file": "world.pmtiles",
+          "name": "World overview",
+          "group": "World",
+          "bounds": [
+            -180,
+            -85.0511,
+            180,
+            85.0511
+          ],
+          "bytes": 190893351
+        },
+        {
+          "file": "AL.pmtiles",
+          "name": "Albania",
+          "group": "Europe",
+          "bounds": [
+            19.222,
+            39.587,
+            21.0867,
+            42.7048
+          ],
+          "bytes": 32192896
+        },
+        {
+          "file": "AT.pmtiles",
+          "name": "Austria",
+          "group": "Europe",
+          "bounds": [
+            9.4712,
+            46.3286,
+            17.1983,
+            49.0598
+          ],
+          "bytes": 333528318
+        },
+        {
+          "file": "BY.pmtiles",
+          "name": "Belarus",
+          "group": "Europe",
+          "bounds": [
+            23.1156,
+            51.1852,
+            32.7695,
+            56.2068
+          ],
+          "bytes": 255456886
+        },
+        {
+          "file": "BE.pmtiles",
+          "name": "Belgium",
+          "group": "Europe",
+          "bounds": [
+            2.4718,
+            49.4452,
+            6.4245,
+            51.5462
+          ],
+          "bytes": 193970928
+        },
+        {
+          "file": "BA.pmtiles",
+          "name": "Bosnia and Herzegovina",
+          "group": "Europe",
+          "bounds": [
+            15.6661,
+            42.5092,
+            19.6689,
+            45.3345
+          ],
+          "bytes": 122238812
+        },
+        {
+          "file": "BG.pmtiles",
+          "name": "Bulgaria",
+          "group": "Europe",
+          "bounds": [
+            22.295,
+            41.1881,
+            28.6535,
+            44.2784
+          ],
+          "bytes": 124514510
+        },
+        {
+          "file": "HR.pmtiles",
+          "name": "Croatia",
+          "group": "Europe",
+          "bounds": [
+            13.4515,
+            42.3663,
+            19.4578,
+            46.597
+          ],
+          "bytes": 150577926
+        },
+        {
+          "file": "CY.pmtiles",
+          "name": "Cyprus",
+          "group": "Europe",
+          "bounds": [
+            32.2217,
+            34.575,
+            34.1491,
+            35.2371
+          ],
+          "bytes": 13459755
+        },
+        {
+          "file": "CZ.pmtiles",
+          "name": "Czech Republic",
+          "group": "Europe",
+          "bounds": [
+            12.0261,
+            48.5079,
+            18.8874,
+            51.09
+          ],
+          "bytes": 331497413
+        },
+        {
+          "file": "DK.pmtiles",
+          "name": "Denmark",
+          "group": "Europe",
+          "bounds": [
+            8.044,
+            54.5186,
+            15.2014,
+            57.8012
+          ],
+          "bytes": 154010249
+        },
+        {
+          "file": "EE.pmtiles",
+          "name": "Estonia",
+          "group": "Europe",
+          "bounds": [
+            21.7824,
+            57.4658,
+            28.2365,
+            59.7209
+          ],
+          "bytes": 70918537
+        },
+        {
+          "file": "FO.pmtiles",
+          "name": "Faroe Islands",
+          "group": "Europe",
+          "bounds": [
+            -7.6941,
+            61.3441,
+            -6.2258,
+            62.4489
+          ],
+          "bytes": 4020653
+        },
+        {
+          "file": "FI.pmtiles",
+          "name": "Finland",
+          "group": "Europe",
+          "bounds": [
+            19.4632,
+            59.7612,
+            31.6195,
+            70.1253
+          ],
+          "bytes": 577172605
+        },
+        {
+          "file": "FR.pmtiles",
+          "name": "France",
+          "group": "Europe",
+          "bounds": [
+            -5.1828,
+            41.3159,
+            9.6096,
+            51.1375
+          ],
+          "bytes": 1320381869
+        },
+        {
+          "file": "DE.pmtiles",
+          "name": "Germany",
+          "group": "Europe",
+          "bounds": [
+            5.8025,
+            47.2211,
+            15.0721,
+            55.1153
+          ],
+          "bytes": 1356146708
+        },
+        {
+          "file": "GR.pmtiles",
+          "name": "Greece",
+          "group": "Europe",
+          "bounds": [
+            19.5765,
+            34.765,
+            28.2898,
+            41.8005
+          ],
+          "bytes": 149181969
+        },
+        {
+          "file": "HU.pmtiles",
+          "name": "Hungary",
+          "group": "Europe",
+          "bounds": [
+            16.044,
+            45.6914,
+            22.9276,
+            48.6192
+          ],
+          "bytes": 148232748
+        },
+        {
+          "file": "IS.pmtiles",
+          "name": "Iceland",
+          "group": "Europe",
+          "bounds": [
+            -24.5899,
+            63.3467,
+            -13.4529,
+            66.6142
+          ],
+          "bytes": 88504646
+        },
+        {
+          "file": "IE.pmtiles",
+          "name": "Ireland",
+          "group": "Europe",
+          "bounds": [
+            -10.5282,
+            51.3957,
+            -5.9435,
+            55.4364
+          ],
+          "bytes": 117489256
+        },
+        {
+          "file": "IT.pmtiles",
+          "name": "Italy",
+          "group": "Europe",
+          "bounds": [
+            6.5527,
+            35.4392,
+            18.5674,
+            47.1352
+          ],
+          "bytes": 695611241
+        },
+        {
+          "file": "XK.pmtiles",
+          "name": "Kosovo",
+          "group": "Europe",
+          "bounds": [
+            19.9748,
+            41.794,
+            21.8228,
+            43.3131
+          ],
+          "bytes": 19719999
+        },
+        {
+          "file": "LV.pmtiles",
+          "name": "Latvia",
+          "group": "Europe",
+          "bounds": [
+            20.9186,
+            55.617,
+            28.2673,
+            58.1251
+          ],
+          "bytes": 92754111
+        },
+        {
+          "file": "LT.pmtiles",
+          "name": "Lithuania",
+          "group": "Europe",
+          "bounds": [
+            20.8746,
+            53.8368,
+            26.8507,
+            56.4926
+          ],
+          "bytes": 135119472
+        },
+        {
+          "file": "LU.pmtiles",
+          "name": "Luxembourg",
+          "group": "Europe",
+          "bounds": [
+            5.6649,
+            49.3913,
+            6.5526,
+            50.225
+          ],
+          "bytes": 30017249
+        },
+        {
+          "file": "MT.pmtiles",
+          "name": "Malta",
+          "group": "Europe",
+          "bounds": [
+            14.1336,
+            35.7512,
+            14.6171,
+            36.1256
+          ],
+          "bytes": 2317654
+        },
+        {
+          "file": "MD.pmtiles",
+          "name": "Moldova",
+          "group": "Europe",
+          "bounds": [
+            26.5679,
+            45.4118,
+            30.1816,
+            48.536
+          ],
+          "bytes": 48021337
+        },
+        {
+          "file": "ME.pmtiles",
+          "name": "Montenegro",
+          "group": "Europe",
+          "bounds": [
+            18.3835,
+            41.8024,
+            20.4052,
+            43.5979
+          ],
+          "bytes": 30410399
+        },
+        {
+          "file": "NL.pmtiles",
+          "name": "Netherlands",
+          "group": "Europe",
+          "bounds": [
+            3.2994,
+            50.6976,
+            7.2485,
+            53.6081
+          ],
+          "bytes": 256017920
+        },
+        {
+          "file": "MK.pmtiles",
+          "name": "North Macedonia",
+          "group": "Europe",
+          "bounds": [
+            20.3942,
+            40.7994,
+            23.0596,
+            42.4203
+          ],
+          "bytes": 27630797
+        },
+        {
+          "file": "NO.pmtiles",
+          "name": "Norway",
+          "group": "Europe",
+          "bounds": [
+            -9.1674,
+            57.9432,
+            33.6904,
+            80.8201
+          ],
+          "bytes": 951758443
+        },
+        {
+          "file": "PL.pmtiles",
+          "name": "Poland",
+          "group": "Europe",
+          "bounds": [
+            14.0739,
+            48.944,
+            24.1932,
+            54.8883
+          ],
+          "bytes": 785891973
+        },
+        {
+          "file": "PT.pmtiles",
+          "name": "Portugal",
+          "group": "Europe",
+          "bounds": [
+            -31.3349,
+            29.9793,
+            -6.1559,
+            42.2036
+          ],
+          "bytes": 164168052
+        },
+        {
+          "file": "RO.pmtiles",
+          "name": "Romania",
+          "group": "Europe",
+          "bounds": [
+            20.1928,
+            43.6001,
+            29.7495,
+            48.3248
+          ],
+          "bytes": 236251034
+        },
+        {
+          "file": "RS.pmtiles",
+          "name": "Serbia",
+          "group": "Europe",
+          "bounds": [
+            18.795,
+            42.185,
+            23.0346,
+            46.2239
+          ],
+          "bytes": 111353431
+        },
+        {
+          "file": "SK.pmtiles",
+          "name": "Slovakia",
+          "group": "Europe",
+          "bounds": [
+            16.7945,
+            47.7,
+            22.5896,
+            49.6518
+          ],
+          "bytes": 137766841
+        },
+        {
+          "file": "SI.pmtiles",
+          "name": "Slovenia",
+          "group": "Europe",
+          "bounds": [
+            13.3153,
+            45.3736,
+            16.5653,
+            46.914
+          ],
+          "bytes": 145219249
+        },
+        {
+          "file": "ES.pmtiles",
+          "name": "Spain",
+          "group": "Europe",
+          "bounds": [
+            -18.2172,
+            27.5922,
+            4.3871,
+            43.8434
+          ],
+          "bytes": 631456665
+        },
+        {
+          "file": "SE.pmtiles",
+          "name": "Sweden",
+          "group": "Europe",
+          "bounds": [
+            11.0582,
+            55.2927,
+            24.2134,
+            69.0863
+          ],
+          "bytes": 931108348
+        },
+        {
+          "file": "CH.pmtiles",
+          "name": "Switzerland",
+          "group": "Europe",
+          "bounds": [
+            5.9048,
+            45.7707,
+            10.5166,
+            47.8512
+          ],
+          "bytes": 177744357
+        },
+        {
+          "file": "UA.pmtiles",
+          "name": "Ukraine",
+          "group": "Europe",
+          "bounds": [
+            22.0828,
+            45.1636,
+            40.2095,
+            52.4189
+          ],
+          "bytes": 601901666
+        },
+        {
+          "file": "GB.pmtiles",
+          "name": "United Kingdom",
+          "group": "Europe",
+          "bounds": [
+            -13.7413,
+            49.1213,
+            1.8212,
+            60.8979
+          ],
+          "bytes": 655677098
+        },
+        {
+          "file": "US-AL.pmtiles",
+          "name": "Alabama",
+          "group": "United States",
+          "bounds": [
+            -88.5361,
+            30.1736,
+            -84.8479,
+            35.0597
+          ],
+          "bytes": 81960484
+        },
+        {
+          "file": "US-AK.pmtiles",
+          "name": "Alaska",
+          "group": "United States",
+          "bounds": [
+            -179.1935,
+            51.1654,
+            179.8309,
+            71.4625
+          ],
+          "bytes": 202038149
+        },
+        {
+          "file": "US-AZ.pmtiles",
+          "name": "Arizona",
+          "group": "United States",
+          "bounds": [
+            -114.8721,
+            31.2772,
+            -108.9966,
+            37.0531
+          ],
+          "bytes": 100315096
+        },
+        {
+          "file": "US-AR.pmtiles",
+          "name": "Arkansas",
+          "group": "United States",
+          "bounds": [
+            -94.6683,
+            32.9609,
+            -89.6173,
+            36.5498
+          ],
+          "bytes": 45739985
+        },
+        {
+          "file": "US-CA.pmtiles",
+          "name": "California",
+          "group": "United States",
+          "bounds": [
+            -124.4592,
+            32.4817,
+            -114.0691,
+            42.0495
+          ],
+          "bytes": 221293722
+        },
+        {
+          "file": "US-CO.pmtiles",
+          "name": "Colorado",
+          "group": "United States",
+          "bounds": [
+            -109.0966,
+            36.9498,
+            -101.9896,
+            41.0498
+          ],
+          "bytes": 124712020
+        },
+        {
+          "file": "US-CT.pmtiles",
+          "name": "Connecticut",
+          "group": "United States",
+          "bounds": [
+            -73.773,
+            40.9511,
+            -71.7457,
+            42.1045
+          ],
+          "bytes": 34706110
+        },
+        {
+          "file": "US-DE.pmtiles",
+          "name": "Delaware",
+          "group": "United States",
+          "bounds": [
+            -75.8386,
+            38.4033,
+            -74.994,
+            39.8886
+          ],
+          "bytes": 12708687
+        },
+        {
+          "file": "US-FL.pmtiles",
+          "name": "Florida",
+          "group": "United States",
+          "bounds": [
+            -87.6769,
+            24.4926,
+            -79.9824,
+            31.0501
+          ],
+          "bytes": 330785177
+        },
+        {
+          "file": "US-GA.pmtiles",
+          "name": "Georgia",
+          "group": "United States",
+          "bounds": [
+            -85.6557,
+            30.3127,
+            -80.7857,
+            35.0504
+          ],
+          "bytes": 100932777
+        },
+        {
+          "file": "US-HI.pmtiles",
+          "name": "Hawaii",
+          "group": "United States",
+          "bounds": [
+            -178.3544,
+            18.8561,
+            -154.7641,
+            28.4517
+          ],
+          "bytes": 7067405
+        },
+        {
+          "file": "US-ID.pmtiles",
+          "name": "Idaho",
+          "group": "United States",
+          "bounds": [
+            -117.2653,
+            41.9495,
+            -111.0002,
+            49.0425
+          ],
+          "bytes": 66200586
+        },
+        {
+          "file": "US-IL.pmtiles",
+          "name": "Illinois",
+          "group": "United States",
+          "bounds": [
+            -91.5689,
+            36.9283,
+            -86.9688,
+            42.5618
+          ],
+          "bytes": 112873839
+        },
+        {
+          "file": "US-IN.pmtiles",
+          "name": "Indiana",
+          "group": "United States",
+          "bounds": [
+            -88.1619,
+            37.7319,
+            -84.734,
+            41.8097
+          ],
+          "bytes": 72615424
+        },
+        {
+          "file": "US-IA.pmtiles",
+          "name": "Iowa",
+          "group": "United States",
+          "bounds": [
+            -96.6879,
+            40.3295,
+            -90.0903,
+            43.551
+          ],
+          "bytes": 59742940
+        },
+        {
+          "file": "US-KS.pmtiles",
+          "name": "Kansas",
+          "group": "United States",
+          "bounds": [
+            -102.1013,
+            36.9498,
+            -94.5605,
+            40.0501
+          ],
+          "bytes": 67644246
+        },
+        {
+          "file": "US-KY.pmtiles",
+          "name": "Kentucky",
+          "group": "United States",
+          "bounds": [
+            -89.6279,
+            36.4486,
+            -81.9152,
+            39.1962
+          ],
+          "bytes": 59510504
+        },
+        {
+          "file": "US-LA.pmtiles",
+          "name": "Louisiana",
+          "group": "United States",
+          "bounds": [
+            -94.0932,
+            28.8784,
+            -88.7609,
+            33.0643
+          ],
+          "bytes": 56226452
+        },
+        {
+          "file": "US-ME.pmtiles",
+          "name": "Maine",
+          "group": "United States",
+          "bounds": [
+            -71.1349,
+            43.0338,
+            -66.9273,
+            47.5097
+          ],
+          "bytes": 53194533
+        },
+        {
+          "file": "US-MD.pmtiles",
+          "name": "Maryland",
+          "group": "United States",
+          "bounds": [
+            -79.5379,
+            37.8811,
+            -74.994,
+            39.7718
+          ],
+          "bytes": 62707048
+        },
+        {
+          "file": "US-MA.pmtiles",
+          "name": "Massachusetts",
+          "group": "United States",
+          "bounds": [
+            -73.5572,
+            41.1893,
+            -69.8747,
+            42.9368
+          ],
+          "bytes": 58986915
+        },
+        {
+          "file": "US-MI.pmtiles",
+          "name": "Michigan",
+          "group": "United States",
+          "bounds": [
+            -90.4625,
+            41.6468,
+            -82.0954,
+            48.3551
+          ],
+          "bytes": 117903635
+        },
+        {
+          "file": "US-MN.pmtiles",
+          "name": "Minnesota",
+          "group": "United States",
+          "bounds": [
+            -97.2792,
+            43.4501,
+            -89.449,
+            49.4195
+          ],
+          "bytes": 126309100
+        },
+        {
+          "file": "US-MS.pmtiles",
+          "name": "Mississippi",
+          "group": "United States",
+          "bounds": [
+            -91.7073,
+            30.1315,
+            -88.0382,
+            35.0501
+          ],
+          "bytes": 37704089
+        },
+        {
+          "file": "US-MO.pmtiles",
+          "name": "Missouri",
+          "group": "United States",
+          "bounds": [
+            -95.823,
+            35.9362,
+            -89.0689,
+            40.6688
+          ],
+          "bytes": 95008632
+        },
+        {
+          "file": "US-MT.pmtiles",
+          "name": "Montana",
+          "group": "United States",
+          "bounds": [
+            -116.0989,
+            44.3266,
+            -103.9886,
+            49.0426
+          ],
+          "bytes": 73902831
+        },
+        {
+          "file": "US-NE.pmtiles",
+          "name": "Nebraska",
+          "group": "United States",
+          "bounds": [
+            -104.1037,
+            39.9501,
+            -95.2673,
+            43.0504
+          ],
+          "bytes": 48351124
+        },
+        {
+          "file": "US-NV.pmtiles",
+          "name": "Nevada",
+          "group": "United States",
+          "bounds": [
+            -120.0508,
+            34.9536,
+            -113.9902,
+            42.0501
+          ],
+          "bytes": 49384612
+        },
+        {
+          "file": "US-NH.pmtiles",
+          "name": "New Hampshire",
+          "group": "United States",
+          "bounds": [
+            -72.6062,
+            42.6509,
+            -70.6542,
+            45.3543
+          ],
+          "bytes": 32728828
+        },
+        {
+          "file": "US-NJ.pmtiles",
+          "name": "New Jersey",
+          "group": "United States",
+          "bounds": [
+            -75.6082,
+            38.8744,
+            -73.8571,
+            41.4062
+          ],
+          "bytes": 61130204
+        },
+        {
+          "file": "US-NM.pmtiles",
+          "name": "New Mexico",
+          "group": "United States",
+          "bounds": [
+            -109.0974,
+            31.2774,
+            -102.9502,
+            37.0498
+          ],
+          "bytes": 59170012
+        },
+        {
+          "file": "US-NY.pmtiles",
+          "name": "New York",
+          "group": "United States",
+          "bounds": [
+            -79.813,
+            40.4495,
+            -71.8074,
+            45.0601
+          ],
+          "bytes": 107992962
+        },
+        {
+          "file": "US-NC.pmtiles",
+          "name": "North Carolina",
+          "group": "United States",
+          "bounds": [
+            -84.3746,
+            33.798,
+            -75.4018,
+            36.6595
+          ],
+          "bytes": 113558844
+        },
+        {
+          "file": "US-ND.pmtiles",
+          "name": "North Dakota",
+          "group": "United States",
+          "bounds": [
+            -104.0976,
+            45.8918,
+            -96.5063,
+            49.0427
+          ],
+          "bytes": 45959706
+        },
+        {
+          "file": "US-OH.pmtiles",
+          "name": "Ohio",
+          "group": "United States",
+          "bounds": [
+            -84.8735,
+            38.3555,
+            -80.4702,
+            42.3738
+          ],
+          "bytes": 134954495
+        },
+        {
+          "file": "US-OK.pmtiles",
+          "name": "Oklahoma",
+          "group": "United States",
+          "bounds": [
+            -103.0508,
+            33.5974,
+            -94.3891,
+            37.0498
+          ],
+          "bytes": 52563409
+        },
+        {
+          "file": "US-OR.pmtiles",
+          "name": "Oregon",
+          "group": "United States",
+          "bounds": [
+            -124.6168,
+            41.9495,
+            -116.405,
+            46.3059
+          ],
+          "bytes": 96611279
+        },
+        {
+          "file": "US-PA.pmtiles",
+          "name": "Pennsylvania",
+          "group": "United States",
+          "bounds": [
+            -80.5702,
+            39.6711,
+            -74.6486,
+            42.5877
+          ],
+          "bytes": 130169035
+        },
+        {
+          "file": "US-RI.pmtiles",
+          "name": "Rhode Island",
+          "group": "United States",
+          "bounds": [
+            -71.9279,
+            41.0958,
+            -71.0719,
+            42.0664
+          ],
+          "bytes": 21920465
+        },
+        {
+          "file": "US-SC.pmtiles",
+          "name": "South Carolina",
+          "group": "United States",
+          "bounds": [
+            -83.4055,
+            31.9825,
+            -78.5232,
+            35.2683
+          ],
+          "bytes": 63612018
+        },
+        {
+          "file": "US-SD.pmtiles",
+          "name": "South Dakota",
+          "group": "United States",
+          "bounds": [
+            -104.1067,
+            42.4683,
+            -96.4036,
+            45.992
+          ],
+          "bytes": 33236746
+        },
+        {
+          "file": "US-TN.pmtiles",
+          "name": "Tennessee",
+          "group": "United States",
+          "bounds": [
+            -90.3627,
+            34.9336,
+            -81.6089,
+            36.7397
+          ],
+          "bytes": 66997974
+        },
+        {
+          "file": "US-TX.pmtiles",
+          "name": "Texas",
+          "group": "United States",
+          "bounds": [
+            -106.7122,
+            25.7939,
+            -93.4648,
+            36.5502
+          ],
+          "bytes": 194963338
+        },
+        {
+          "file": "US-UT.pmtiles",
+          "name": "Utah",
+          "group": "United States",
+          "bounds": [
+            -114.0925,
+            36.9498,
+            -108.9963,
+            42.0501
+          ],
+          "bytes": 64068559
+        },
+        {
+          "file": "US-VT.pmtiles",
+          "name": "Vermont",
+          "group": "United States",
+          "bounds": [
+            -73.4885,
+            42.6793,
+            -71.4557,
+            45.0637
+          ],
+          "bytes": 24104238
+        },
+        {
+          "file": "US-VA.pmtiles",
+          "name": "Virginia",
+          "group": "United States",
+          "bounds": [
+            -83.7175,
+            36.4898,
+            -75.1933,
+            39.5008
+          ],
+          "bytes": 116641753
+        },
+        {
+          "file": "US-WA.pmtiles",
+          "name": "Washington",
+          "group": "United States",
+          "bounds": [
+            -124.7846,
+            45.5163,
+            -116.8288,
+            49.0425
+          ],
+          "bytes": 120491242
+        },
+        {
+          "file": "US-WV.pmtiles",
+          "name": "West Virginia",
+          "group": "United States",
+          "bounds": [
+            -82.6874,
+            37.1548,
+            -77.6847,
+            40.6968
+          ],
+          "bytes": 86634011
+        },
+        {
+          "file": "US-WI.pmtiles",
+          "name": "Wisconsin",
+          "group": "United States",
+          "bounds": [
+            -92.9517,
+            42.4418,
+            -86.2006,
+            47.358
+          ],
+          "bytes": 120065425
+        },
+        {
+          "file": "US-WY.pmtiles",
+          "name": "Wyoming",
+          "group": "United States",
+          "bounds": [
+            -111.1014,
+            40.9498,
+            -104.0024,
+            45.0501
+          ],
+          "bytes": 67079509
+        }
+      ]
+    }
+  ],
+  "overlays": []
+}
